@@ -32,7 +32,7 @@ export default function LandingPage() {
       <section className="relative overflow-hidden bg-gradient-to-br from-primary/5 via-background to-primary/10 py-24 sm:py-32">
         <div className="mx-auto max-w-7xl px-4 text-center">
           <h1 className="mx-auto max-w-4xl text-4xl font-bold tracking-tight text-foreground sm:text-6xl">
-            코딩 교육의 새로운 기준 가나다라마바사 
+            코딩 교육의 새로운 기준
             <span className="block text-primary">CodeLearn</span>
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-lg text-muted-foreground">
